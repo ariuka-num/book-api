@@ -14,7 +14,7 @@ def home():
     return jsonify({
         "application": "Book API",
         "student_id": "J.DS26E003",
-        "version": "v1",
+        "version": "v2",
         "hostname": socket.gethostname()
     })
 
